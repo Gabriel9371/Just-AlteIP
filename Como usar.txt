@@ -1,0 +1,46 @@
+AJUSTAIP - GUIA RAPIDO
+
+Desenvolvido por D. Gabriel.
+
+O QUE FAZ
+Procura um computador que aceite conexao na porta indicada no Banco.ini.
+Se encontrar exatamente um candidato, atualiza o IP na secao [BD].
+
+ANTES DE USAR
+1. Faca uma copia manual do Banco.ini.
+2. Confirme que o computador esta conectado a rede correta.
+3. Execute com permissao para acessar e alterar o arquivo.
+
+COMO EXECUTAR
+
+Opcao 1 - procurar os caminhos padrao:
+    ajustaip.exe
+
+O programa procura:
+    C:\Sistema\Banco.ini
+    C:\MageLite\Banco.ini
+
+Opcao 2 - informar o arquivo:
+    ajustaip.exe "C:\Sistema\Banco.ini"
+
+Para processar mais de um arquivo:
+    ajustaip.exe "C:\Sistema\Banco.ini" "C:\MageLite\Banco.ini"
+
+PORTA
+O programa usa PORT na secao [BD], se estiver configurada.
+Se nao encontrar essa chave, usa a porta 3050.
+
+RESULTADOS
+0 - Sucesso ou nenhuma alteracao necessaria.
+1 - Erro ao processar o arquivo, a rede ou o IP.
+2 - Mais de um computador respondeu; o arquivo nao foi alterado.
+3 - Nenhum candidato foi encontrado.
+
+O log ajustaip.log fica na mesma pasta do executavel.
+Quando altera o INI, o programa tenta criar uma copia .bak.
+
+IMPORTANTE
+O programa verifica somente se a porta TCP aceita conexao. Ele nao confirma
+que o servico encontrado e o Firebird nem que aquele computador e o servidor
+correto. Se o IP atual responder na porta, o programa nao procura outro.
+Confira o resultado e mantenha sua propria copia do INI.
