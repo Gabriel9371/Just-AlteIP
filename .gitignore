@@ -1,13 +1,8 @@
 # Desenvolvido por D. Gabriel.
 
-# Arquivos temporarios e backups criados durante a execucao
-*.log
-*.bak
-*.tmp
-
-# Arquivos intermediarios de compilacao
-*.o
-*.obj
-
-# Fonte temporario de teste
-/teste.c
+# Ignora tudo
+/*
+!/.gitignore
+!/Como usar.txt
+!/main.c
+!/README.md
